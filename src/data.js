@@ -72,7 +72,7 @@ export const projectsMeta = [
     image: '/projects/kokpar3d.jpg',
     stack: ['React', 'Three.js', 'Supabase'],
     links: [
-      { label: 'GitHub', href: 'https://github.com/yessenbekov/kokpar_app' },
+      { label: 'Live', href: 'https://kokpar.online' },
     ],
   },
   {
@@ -81,17 +81,14 @@ export const projectsMeta = [
     image: '/projects/daukey.jpg',
     stack: ['Next.js', 'TypeScript'],
     links: [
-      { label: 'Live', href: 'https://daukey-app.vercel.app' },
-      { label: 'GitHub', href: 'https://github.com/yessenbekov/daukey_app' },
+      { label: 'Live', href: 'https://daukey.club' },
     ],
   },
   {
     id: 'shezhire',
     name: 'Shezhire',
     stack: ['Expo', 'React Native', 'Supabase'],
-    links: [
-      { label: 'GitHub', href: 'https://github.com/yessenbekov/shezhire' },
-    ],
+    links: [],
   },
   {
     id: 'unilab',
@@ -100,7 +97,6 @@ export const projectsMeta = [
     stack: ['Next.js', 'TypeScript'],
     links: [
       { label: 'Live', href: 'https://unilab-app.vercel.app' },
-      { label: 'GitHub', href: 'https://github.com/yessenbekov/unilab_app' },
     ],
   },
   {
@@ -110,7 +106,6 @@ export const projectsMeta = [
     stack: ['JavaScript', 'PWA'],
     links: [
       { label: 'Live', href: 'https://codequest-rho-rust.vercel.app' },
-      { label: 'GitHub', href: 'https://github.com/yessenbekov/codequest' },
     ],
   },
 ]

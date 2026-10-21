@@ -149,13 +149,15 @@ function App() {
                       <li key={s}>{s}</li>
                     ))}
                   </ul>
-                  <div className="project-links">
-                    {p.links.map((l) => (
-                      <a key={l.label} href={l.href} target="_blank" rel="noreferrer">
-                        {l.label} &rarr;
-                      </a>
-                    ))}
-                  </div>
+                  {p.links.length > 0 && (
+                    <div className="project-links">
+                      {p.links.map((l) => (
+                        <a key={l.label} href={l.href} target="_blank" rel="noreferrer">
+                          {l.label} &rarr;
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </article>
               )
             })}
