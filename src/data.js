@@ -94,8 +94,11 @@ export const projectsMeta = [
   {
     id: 'shezhire',
     name: 'Shezhire',
-    stack: ['Expo', 'React Native', 'Supabase'],
-    links: [],
+    image: '/projects/shezhire.jpg',
+    stack: ['React', 'TypeScript', 'Supabase', 'PWA'],
+    links: [
+      { label: 'Live', href: 'https://horse-shezhire.vercel.app' },
+    ],
   },
   {
     id: 'unilab',

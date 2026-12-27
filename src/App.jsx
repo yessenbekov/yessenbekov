@@ -69,11 +69,9 @@ function Project({ project, variant }) {
 
   return (
     <article className={`project project-${variant}${link ? ' is-linked' : ''}`}>
-      {project.image && (
-        <div className="project-thumb">
-          <img src={project.image} alt={project.name} width="900" height="562" loading="lazy" />
-        </div>
-      )}
+      <div className="project-thumb">
+        <img src={project.image} alt={project.name} width="1280" height="800" loading="lazy" />
+      </div>
       <div className="project-body">
         <h3>{project.name}</h3>
         <p>{t.projects[project.id].description}</p>
@@ -103,8 +101,6 @@ function App() {
   }, [active])
 
   const [featured, ...rest] = projectsMeta
-  const shots = rest.filter((p) => p.image)
-  const plain = rest.filter((p) => !p.image)
 
   const navLabel = (id) => (id === 'contact' ? t.contact.nav : t.sections[id])
 
@@ -245,13 +241,10 @@ function App() {
             <h2 id="projects-title">{t.sections.projects}</h2>
             <Project project={featured} variant="featured" />
             <div className="project-grid">
-              {shots.map((p) => (
+              {rest.map((p) => (
                 <Project key={p.id} project={p} variant="shot" />
               ))}
             </div>
-            {plain.map((p) => (
-              <Project key={p.id} project={p} variant="plain" />
-            ))}
           </div>
         </section>
 

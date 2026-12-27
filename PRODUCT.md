@@ -30,7 +30,7 @@ Static single-page React + Vite site, no backend, no auth, no forms beyond `mail
 - Experience and education content is sourced from a real LinkedIn export (PDF); not fabricated.
 - Project descriptions come from real GitHub repos the user owns.
 - Kazakh (KZ) translations were AI-assisted and have **not** been reviewed by a native speaker; flagged as a known gap before wide KZ-audience distribution.
-- One project (Shezhire, an Expo/React Native app) has no live web build, so it intentionally has no screenshot thumbnail on the card. This is expected, not a bug.
+- Shezhire has a live PWA at horse-shezhire.vercel.app (React, TypeScript, Supabase); every project card carries a screenshot of its live site.
 - Deployment target (Vercel/Netlify/GitHub Pages/custom domain) is undecided.
 
 ## Brand Commitments
@@ -45,7 +45,7 @@ Static single-page React + Vite site, no backend, no auth, no forms beyond `mail
 
 - Real work history: DNA Payments (Team Lead, Senior Frontend Developer), InvestaX, Titanium Technologies, Halyk Bank, Prime Source, QAZKOM.
 - Real education: Al-Farabi Kazakh National University.
-- Real project screenshots captured via headless Chrome from the live deployments: Daukey, Unilab, CodeQuest, plus a local capture of Kokpar 3D's login screen.
+- Real project screenshots captured via headless Chrome from the live deployments: Kokpar 3D, Daukey, Unilab, CodeQuest, Shezhire.
 - Real social links: GitHub, LinkedIn, Telegram, Instagram, email.
 - No testimonials, client logos, or case studies exist yet. Do not invent any.
 

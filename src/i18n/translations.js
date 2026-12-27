@@ -97,7 +97,7 @@ export const translations = {
         description: 'Web platform for a kokpar sports club: team info, schedules, and news for the community.',
       },
       shezhire: {
-        description: 'Genealogy tracker for horses that records pedigree and lineage for breeders.',
+        description: 'Horse pedigree records for breeders: herds, brands, lineage and reports. Installs on a phone and works offline.',
       },
       unilab: {
         description: 'Web presence for a medical organization: services, staff, and contact information.',
@@ -236,7 +236,7 @@ export const translations = {
         description: 'Веб-платформа кокпар-клуба: информация о команде, расписание и новости для сообщества.',
       },
       shezhire: {
-        description: 'Трекер родословной лошадей: фиксирует происхождение и родословную для коневодов.',
+        description: 'Родословные лошадей для коневодов: табуны, клейма, происхождение и отчёты. Ставится на телефон и работает без сети.',
       },
       unilab: {
         description: 'Веб-присутствие медицинской организации: услуги, персонал и контактная информация.',
@@ -377,7 +377,7 @@ export const translations = {
         description: 'Кокпар клубының веб-платформасы: команда туралы ақпарат, кесте және қауымдастыққа арналған жаңалықтар.',
       },
       shezhire: {
-        description: 'Жылқылардың шежіресін тіркейтін қосымша: өсіруші үшін тектілік пен шежіре жазбалары.',
+        description: 'Жылқы өсірушілерге арналған шежіре: үйірлер, клеймолар, ата-тегі және есептер. Телефонға орнатылады, интернетсіз де жұмыс істейді.',
       },
       unilab: {
         description: 'Медициналық ұйымның веб-беті: қызметтер, қызметкерлер және байланыс ақпараты.',
