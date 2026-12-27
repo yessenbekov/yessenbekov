@@ -8,6 +8,9 @@
   --accent: #8fa8ff;
   --accent-dim: rgba(143, 168, 255, 0.16);
   --accent-2: #22d3ee;
+  --btn: #3b55e6;
+  --btn-hover: #2f46c9;
+  --plate: #12142b;
 
   --sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
   --display: 'Space Grotesk', var(--sans);
@@ -29,7 +32,7 @@
     --bg-alt: #ffffff;
     --text: #3d4451;
     --text-h: #12151a;
-    --text-dim: #6b7480;
+    --text-dim: #5f6874;
     --border: #e3e6eb;
     --accent: #3550e0;
     --accent-dim: rgba(53, 80, 224, 0.08);
@@ -42,11 +45,23 @@
   box-sizing: border-box;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 body {
   margin: 0;
 }
 
 h1, h2, h3, h4 {
+  text-wrap: balance;
   color: var(--text-h);
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -61,7 +76,8 @@ a {
   color: inherit;
 }
 
-ul {
+ul,
+ol {
   list-style: none;
   margin: 0;
   padding: 0;

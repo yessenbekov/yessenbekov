@@ -8,6 +8,7 @@ export const translations = {
       location: 'Almaty, Kazakhstan',
       title: 'Team Lead & Senior Frontend Engineer',
       tagline: 'Building & scaling FinTech platforms',
+      tyess: 'Custom development, consulting, code audits',
     },
     sections: {
       about: 'About',
@@ -122,6 +123,16 @@ export const translations = {
       engagement: 'One-off projects, ongoing consulting, or hourly engagement: whatever fits the task.',
       cta: 'Get in touch',
     },
+    contact: {
+      nav: 'Contact',
+      heading: 'Let\'s talk',
+      text: 'A role, a project or a code audit: write by email or Telegram.',
+      email: 'Send an email',
+    },
+    dates: {
+      present: 'Present',
+      months: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+    },
     footer: {
       rights: '© {year} Talgat Yessenbekov',
     },
@@ -136,6 +147,7 @@ export const translations = {
       location: 'Алматы, Казахстан',
       title: 'Тимлид и старший frontend-инженер',
       tagline: 'Строю и масштабирую FinTech-платформы',
+      tyess: 'Разработка на заказ, консалтинг, аудит кода',
     },
     sections: {
       about: 'Обо мне',
@@ -250,6 +262,16 @@ export const translations = {
       engagement: 'Разовые проекты, постоянное консультирование или почасовая занятость, в зависимости от задачи.',
       cta: 'Связаться',
     },
+    contact: {
+      nav: 'Контакты',
+      heading: 'Давайте обсудим',
+      text: 'Вакансия, проект или аудит кода: напишите на почту или в Telegram.',
+      email: 'Написать на почту',
+    },
+    dates: {
+      present: 'сейчас',
+      months: ['янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя','дек'],
+    },
     footer: {
       rights: '© {year} Талгат Есенбеков',
     },
@@ -264,6 +286,7 @@ export const translations = {
       location: 'Алматы, Қазақстан',
       title: 'Команда жетекшісі және аға frontend-инженер',
       tagline: 'FinTech платформаларын құру және масштабтау',
+      tyess: 'Тапсырыс бойынша әзірлеу, кеңес, код аудиті',
     },
     sections: {
       about: 'Мен туралы',
@@ -379,6 +402,16 @@ export const translations = {
       engagementLabel: 'Жұмыс форматы',
       engagement: 'Бір реттік жобалар, тұрақты консультация немесе сағаттық жұмыс, тапсырмаға байланысты.',
       cta: 'Хабарласу',
+    },
+    contact: {
+      nav: 'Байланыс',
+      heading: 'Сөйлесейік',
+      text: 'Бос орын, жоба немесе код аудиті: поштаға немесе Telegram-ға жазыңыз.',
+      email: 'Хат жазу',
+    },
+    dates: {
+      present: 'қазір',
+      months: ['қаң','ақп','нау','сәу','мам','мау','шіл','там','қыр','қаз','қар','жел'],
     },
     footer: {
       rights: '© {year} Талғат Есенбеков',
