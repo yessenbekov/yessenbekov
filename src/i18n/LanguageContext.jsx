@@ -4,6 +4,12 @@ import { translations, LANGUAGES } from './translations'
 const LanguageContext = createContext(null)
 const STORAGE_KEY = 'portfolio-lang'
 
+const OG_LOCALES = { en: 'en_US', ru: 'ru_RU', kz: 'kk_KZ' }
+
+function setMeta(selector, content) {
+  document.querySelector(selector)?.setAttribute('content', content)
+}
+
 function detectDefault() {
   const stored = localStorage.getItem(STORAGE_KEY)
   if (LANGUAGES.includes(stored)) return stored
@@ -20,6 +26,15 @@ export function LanguageProvider({ children }) {
   useEffect(() => {
     localStorage.setItem(STORAGE_KEY, lang)
     document.documentElement.lang = lang === 'kz' ? 'kk' : lang
+
+    const { title, description } = translations[lang].meta
+    document.title = title
+    setMeta('meta[name="description"]', description)
+    setMeta('meta[property="og:title"]', title)
+    setMeta('meta[property="og:description"]', description)
+    setMeta('meta[name="twitter:title"]', title)
+    setMeta('meta[name="twitter:description"]', description)
+    setMeta('meta[property="og:locale"]', OG_LOCALES[lang])
   }, [lang])
 
   return (

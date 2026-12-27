@@ -1,5 +1,9 @@
 export const translations = {
   en: {
+    meta: {
+      title: 'Talgat Yessenbekov | Frontend Team Lead & Tyess Group',
+      description: 'Team Lead & Senior Frontend Engineer with 10+ years in FinTech. React, TypeScript, Next.js. Tyess Group: custom development, consulting, code audits.',
+    },
     hero: {
       location: 'Almaty, Kazakhstan',
       title: 'Team Lead & Senior Frontend Engineer',
@@ -124,6 +128,10 @@ export const translations = {
   },
 
   ru: {
+    meta: {
+      title: 'Талгат Есенбеков | Frontend Team Lead и Tyess Group',
+      description: 'Тимлид и старший frontend-инженер, 10+ лет в FinTech. React, TypeScript, Next.js. Tyess Group: разработка на заказ, консалтинг, аудит кода.',
+    },
     hero: {
       location: 'Алматы, Казахстан',
       title: 'Тимлид и старший frontend-инженер',
@@ -248,6 +256,10 @@ export const translations = {
   },
 
   kz: {
+    meta: {
+      title: 'Талғат Есенбеков | Frontend Team Lead және Tyess Group',
+      description: 'Команда жетекшісі және аға frontend-инженер, FinTech саласында 10+ жыл. React, TypeScript, Next.js. Tyess Group: тапсырыс бойынша әзірлеу, кеңес, код аудиті.',
+    },
     hero: {
       location: 'Алматы, Қазақстан',
       title: 'Команда жетекшісі және аға frontend-инженер',

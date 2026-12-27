@@ -139,7 +139,7 @@ function App() {
                 <article key={p.id} className="project-card">
                   {p.image && (
                     <div className="project-thumb">
-                      <img src={p.image} alt="" loading="lazy" />
+                      <img src={p.image} alt={p.name} width="900" height="562" loading="lazy" />
                     </div>
                   )}
                   <h3>{p.name}</h3>
